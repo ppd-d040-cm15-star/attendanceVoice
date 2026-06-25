@@ -1,0 +1,5 @@
+streamlit>=1.40
+huggingface_hub>=0.27
+python-dotenv>=1.0
+rapidfuzz>=3.9
+pandas>=2.2
